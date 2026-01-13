@@ -1,5 +1,5 @@
-import Abouth from "../Abouth";
-import ServiceCard from "../ServiceCard";
+import Abouth from "./Abouth";
+import ServiceCard from "./ServiceCard";
 
 const Section2 = () => {
   return (
