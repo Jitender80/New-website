@@ -1,6 +1,5 @@
-import React from 'react'
-import ServiceCard from './ServiceCard'
-import Abouth from '../Abouth'
+import Abouth from "./Abouth";
+import ServiceCard from "./ServiceCard";
 
 const Section2 = () => {
   return (
