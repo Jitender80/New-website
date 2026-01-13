@@ -2,9 +2,10 @@
 import 'remixicon/fonts/remixicon.css'
 import Navbar from './components/header/Navbar'
 import Section1 from './components/section1/Section1'
-import Section2 from './components/section2/section2'
+
 import ForthSection from './components/section3/ForthSection'
 import Footer from './components/footer/Footer'
+import TwoSection from './components/section2/TwoSection'
 
 
 
@@ -13,7 +14,7 @@ const App = () => {
     <div className='  overflow-x-hidden '>
       <Navbar/>
       <Section1/>
-      <Section2/>
+      <TwoSection/>
       <ForthSection/>
        <Footer/>
       
