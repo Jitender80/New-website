@@ -1,6 +1,6 @@
 import React from 'react'
 
-import NavContent from './Navcontent'
+import NavContent from '../NavContent'
 
 
 const Navbar = () => {
