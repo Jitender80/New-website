@@ -56,14 +56,14 @@ const ServiceCard = () => {
                 Bring your ideas to life through dynamic <br /> visuals and engaging animations.
               </p>
               <div className="w-full h-36 my-3 bg-amber-300 rounded-3xl overflow-hidden">
-                <iframe 
+                <video 
                   src={(service.videoLink)}
                   className="w-full h-full object-cover"
-                  title={service.serviceName}
-                  frameBorder="0"
-                  allow="autoplay; encrypted-media"
-                  allowFullScreen
-                ></iframe>
+                  muted
+                  loop
+                  autoPlay
+                  playsInline
+                />
 
                   
               </div>
