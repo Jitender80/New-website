@@ -1,8 +1,8 @@
-import Abouth from "./Abouth"
-import ServiceCard from "./ServiceCard"
+import React from 'react'
+import ServiceCard from './ServiceCard'
+import Abouth from './Abouth'
 
-
-const Section2 = () => {
+const TwoSection = () => {
   return (
     <div className=' w-full  overflow-x-hidden px-3 py-4'>
       <div className="h-full w-full border-2 border-gray-300  rounded-4xl px-18 pb-20 ">
@@ -31,4 +31,4 @@ const Section2 = () => {
   )
 }
 
-export default Section2
+export default TwoSection
