@@ -3,10 +3,8 @@ import gsap from 'gsap'
 import log from '../../assets/log.png'
 import HeroUp from './HeroUp'
 
-
-
 const Section1 = () => {
-  const subtitleRef = useRef(null)
+ const subtitleRef = useRef(null)
   const titleRef = useRef(null)
   const imageRef = useRef(null)
   const buttonsRef = useRef(null)

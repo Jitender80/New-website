@@ -1,5 +1,6 @@
-import Abouth from "./Abouth";
-import ServiceCard from "./ServiceCard";
+import Abouth from "./Abouth"
+import ServiceCard from "./ServiceCard"
+
 
 const Section2 = () => {
   return (
@@ -13,14 +14,15 @@ const Section2 = () => {
         </div>
 
           {/* Cards section */}
-
           <div className="cards1 w-full flex gap-2  overflow-x-auto">
             <ServiceCard/>
+            
           </div>
         
 
         {/* abouth */}
-        <Abouth />
+        <Abouth/>
+        
 
 
       </div>

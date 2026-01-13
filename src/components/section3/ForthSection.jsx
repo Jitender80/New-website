@@ -1,8 +1,8 @@
 import React from 'react'
 import ProjectCard from './ProjectCard'
 
-const Section3 = () => {
-  return (
+const ForthSection = () => {
+   return (
     <div className=' w-screen  overflow-x-hidden'>
       <div className="w-full px-16 flex flex-col items-center justify-center ">
         
@@ -14,8 +14,8 @@ const Section3 = () => {
 
         {/* project cards */}
         <div className="cards1 w-full flex mt-8 gap-2 overflow-x-auto">
-           <ProjectCard/>
-
+           
+          <ProjectCard/>
 
         </div>
        
@@ -27,4 +27,4 @@ const Section3 = () => {
   )
 }
 
-export default Section3
+export default ForthSection

@@ -1,9 +1,7 @@
-// ...existing code...
 import React, { useContext, useEffect, useRef } from 'react'
 import { ContextData } from '../../ContextData/ContextServiceData'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-
 gsap.registerPlugin(ScrollTrigger)
 
 const ServiceCard = () => {
@@ -79,4 +77,3 @@ const ServiceCard = () => {
 }
 
 export default ServiceCard
-// ...existing code...
